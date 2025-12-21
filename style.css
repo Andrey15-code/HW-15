@@ -11,36 +11,34 @@
   align-items: center;
   justify-content: center;
   height: 150px;
+  flex-grow: 1;
 }
 
 /* верхній ряд */
 .item:nth-child(1) {
   order: 1;
-  width: 50%;
+  flex-basis: 50%;
   background: #ff6b57;
 }
 
 .item:nth-child(5) {
   order: 2;
-  width: 50%;
+  flex-basis: 50%;
   background: #ffb02e;
 }
 
 /* нижній ряд */
 .item:nth-child(3) {
   order: 3;
-  width: 33.33%;
   background: #6a3d9a;
 }
 
 .item:nth-child(2) {
   order: 4;
-  width: 33.33%;
   background: #4f86b5;
 }
 
 .item:nth-child(4) {
   order: 5;
-  width: 33.33%;
   background: #188a1a;
 }
